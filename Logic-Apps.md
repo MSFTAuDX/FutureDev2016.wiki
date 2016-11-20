@@ -15,4 +15,3 @@ To create a Logic App (workflow) to publish items from the API to Twitter, as sh
 * Select "Add an action" within the "for each" loop and select "Twitter - post a tweet" from the "Show Microsoft Managed APIs" selection. Select "title" from "Get News"  in the dynamic content section as the "Tweet text" to be tweeted.
 
 * You are now done.  Select "save" in the top left corner of the Logic Apps Designer to save the workflow and start it running.
-* * 
