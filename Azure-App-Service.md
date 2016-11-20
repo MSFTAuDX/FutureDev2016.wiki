@@ -9,6 +9,8 @@ ConnectionStrings:TableStorage:ConnectionString	<br/>
 ConnectionStrings:TableStorage:NewsTableId	DxNews<br/>
 NotificationSettings:UrlCallback	
 
+See [Project Setup](Project-Setup) for more information.
+
 * Create a new deployment slot (https://azure.microsoft.com/en-us/documentation/articles/web-sites-staged-publishing/) called "staging", cloning the configuration setting for the production slot
 
 * Connect the staging deployment slot to the github repository (https://azure.microsoft.com/en-us/documentation/articles/app-service-continuous-deployment/)
