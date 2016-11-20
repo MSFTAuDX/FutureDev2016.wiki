@@ -4,9 +4,9 @@ To reproduce the demonstration as shown on stage, follow these steps to host the
 
 * Set the following app settings (https://azure.microsoft.com/en-us/documentation/articles/web-sites-configure/#application-settings) for the new web app:
 
-ApplicationInsights:InstrumentationKey
-ConnectionStrings:TableStorage:ConnectionString	
-ConnectionStrings:TableStorage:NewsTableId	DxNews
+ApplicationInsights:InstrumentationKey <br/>
+ConnectionStrings:TableStorage:ConnectionString	<br/>
+ConnectionStrings:TableStorage:NewsTableId	DxNews<br/>
 NotificationSettings:UrlCallback	
 
 * Create a new deployment slot (https://azure.microsoft.com/en-us/documentation/articles/web-sites-staged-publishing/) called "staging", cloning the configuration setting for the production slot
