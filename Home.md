@@ -76,7 +76,22 @@ Now your code can run inside the most popular chat engines like Slack, Skype and
 
 ## DevOps Overview
 
+DevOps offers many benefits to organisations. Read more about these in the [2016 State of DevOps report](https://puppet.com/resources/white-paper/2016-state-of-devops-report).
+
 ## VSTS - What you need to know
+
+You can quickly and easily manage your projects using the new [Agile Planning Improvements](Agile-Planning-Improvements) in Visual Studio Team Services and Team Foundation Server.
+
+Collect and analysis application performance and usage using [Azure Application Analytics](Azure-Application-Insights).
+
+Increase developer productivity by using the powerful new context aware searching in [Code Search](Code-Search).
+
+Manage your packages using Microsoft [Package Management](Package-Management) which supports NuGet and npm feeds.
+
+Use the new [Test and Feedback](Test-And-Feedback) extension in Chrome and create bugs, tasks and test cases quickly and easily.
+
+Find great extensions in the [Visual Studio Marketplace](VS-Marketplace) to quickly integrate many popular tools into VSTS and TFS.    
+
 
 ## OSS and Microsoft
 

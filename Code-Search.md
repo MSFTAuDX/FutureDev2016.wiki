@@ -5,3 +5,5 @@ CodeSearch is available in both Visual Studio Team Services ([extension](https:/
 
 
 [Learn more](https://www.visualstudio.com/en-us/docs/search/overview)
+
+Return to [Home](Home)

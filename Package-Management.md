@@ -6,3 +6,8 @@ Package Management is an extension that makes it easy to discover, install, and 
 Package Management is available in both Visual Studio Team Services ([extension](https://marketplace.visualstudio.com/items?itemName=ms.feed)) and Team Foundation Server 2017. It allows you to quickly and easily search all of your C#, VB, C++ and Java code and then dynamically refine the results.
 
 [Learn more](https://www.visualstudio.com/en-us/docs/package/overview) | [Package Management QuickStart](https://www.visualstudio.com/en-us/docs/package/get-started)
+
+The following video was released at the [Microsoft Connect(); // 2016](https://channel9.msdn.com/Events/Connect/2016) conference the day after the Australian Developer event.
+- [npm and continuous delivery in Package Management](https://channel9.msdn.com/Events/Connect/2016/143)
+
+Return to [Home](Home)

@@ -12,3 +12,5 @@ Learn more about the planning and tracking capabilities of Visual Studio Team Se
 - [Tracking and querying your work](https://www.visualstudio.com/en-us/docs/work/track/using-queries)
 - [Productivity tips](https://www.visualstudio.com/en-us/docs/work/productivity/productivity-tips)
 - [Customising your work tracking experience](https://www.visualstudio.com/en-us/docs/work/customize/customize-work)
+
+Return to [Home](Home)
